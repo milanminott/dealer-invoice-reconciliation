@@ -34,3 +34,7 @@ Marking an item reviewed leaves the statement totals unchanged. The reviewer can
 ## How the example works
 
 This offline simulation uses 22 fictional entries with the matching records and review flags already supplied. JavaScript calculates the totals in cents. The demo runs locally, accepts no uploads and makes no calls to an AI service or accounting system.
+
+## How AI was used
+
+In the shop, AI helps match dealer statements to invoices, return slips and credits. Staff review discrepancies and follow up with the dealer. ChatGPT helped create the fictional records, interactive demo and case study. The demo uses the supplied records to show how five returns can appear as a single credit.
